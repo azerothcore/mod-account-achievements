@@ -11,6 +11,7 @@
 */
 
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "ScriptMgr.h"
 #include "Chat.h"
 #include "Player.h"
